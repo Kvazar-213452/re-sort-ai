@@ -1,5 +1,7 @@
 # ReSort AI
 
+![ReSort AI home page](docs/screenshot.png)
+
 ReSort AI is a web app that identifies an object from a photo and instantly tells you which bin it belongs in and how to dispose of it correctly.
 
 ## Demo
