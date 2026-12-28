@@ -60,7 +60,7 @@ export const config = {
 } as const;
 
 export function getMongoUri(): string {
-  const uri = "mongodb://mongo:JZfnHAdXTWiBXRLekvxnYkICvFaLKYpH@shuttle.proxy.rlwy.net:58083";
+  const uri = process.env.MONGODB_URI;
   if (!uri) {
     throw new Error("MONGODB_URI is not configured. Add it to .env.local and restart the dev server.");
   }
